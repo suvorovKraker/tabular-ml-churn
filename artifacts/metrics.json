@@ -1,0 +1,28 @@
+{
+  "n_rows": 8000,
+  "churn_rate": 0.166625,
+  "test_size": 1600,
+  "metrics": {
+    "baseline_logreg": {
+      "roc_auc": 0.8463239405356958,
+      "f1": 0.5108556832694764,
+      "threshold": 0.5
+    },
+    "catboost": {
+      "roc_auc": 0.8247511316031254,
+      "f1": 0.5587188612099644,
+      "threshold": 0.6500000000000001
+    }
+  },
+  "best_model": "catboost",
+  "confusion_matrix_catboost": [
+    [
+      1195,
+      138
+    ],
+    [
+      110,
+      157
+    ]
+  ]
+}

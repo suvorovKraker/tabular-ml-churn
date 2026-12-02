@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# модели можно переобучить через python -m src.train
+artifacts/*.joblib

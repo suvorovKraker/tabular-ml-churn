@@ -1,0 +1,9 @@
+branch_id,tenure_months,lessons_attended,lessons_missed,avg_homework_score,support_tickets,payment_delay_days,plan,channel,churn_proba,churn_pred
+9,14,12,12,89.8,1,3.0,standard,ads,0.4753,0
+10,2,17,9,49.9,0,3.0,basic,ads,0.7821,1
+11,11,10,0,70.4,1,2.0,basic,organic,0.2562,0
+13,21,14,6,77.0,1,2.0,standard,ads,0.1846,0
+6,14,13,11,93.2,1,4.0,standard,ads,0.3842,0
+3,8,25,0,64.7,1,0.0,standard,organic,0.0382,0
+6,11,29,13,86.9,1,0.0,pro,organic,0.0942,0
+8,17,8,2,71.5,1,0.0,standard,ads,0.2652,0
